@@ -76,7 +76,8 @@ print.QAPGLM <- function(x, ...,
       cmat[, 4] <- format(x$larger[1, ])
       cmat[, 5] <- format(x$abs[1, ])
       if (x$nullhyp == "qapspp") cmat[1, 3:5] <- "*"
-      colnames(cmat) <- c("Estimate", "Exp(b)", "Pr(<=b)", "Pr(>=b)", "Pr(>=|b|)")
+      colnames(cmat) <- c("Estimate", "Exp(b)", "Pr(<=b)",
+                          "Pr(>=b)", "Pr(>=|b|)")
       rownames(cmat) <- names(x$coefficients)
       print.table(cmat)
       cat("--------------\n")
